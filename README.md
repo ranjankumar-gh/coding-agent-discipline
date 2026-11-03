@@ -17,6 +17,12 @@ table (`kit/claim-evidence-table/`): a template and a checker that prints a repo
 
     python kit/claim-evidence-table/check_table.py kit/claim-evidence-table/examples/hook-after.md
 
+Chapter 14's is the skill pressure-test suite (`kit/skill-pressure-test-suite/`): scenario and
+run-record templates, a checker that refuses a GREEN run with no failing RED, and the pilot
+harness. The book's own pressure and pilot records are in `eval/`.
+
+    python kit/skill-pressure-test-suite/check_suite.py eval/pressure
+
 ## Run the tests
 
     python -m venv .venv
